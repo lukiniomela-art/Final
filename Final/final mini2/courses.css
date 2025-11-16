@@ -1,0 +1,440 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+header {
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+
+.headerhead {
+    display: flex;
+    justify-content: center;
+
+    height: 55px;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(255, 149, 0, 1);
+    color: white;
+
+    gap: 10px;
+    width: 100%;
+     max-width: 1500px;
+     
+    margin: auto;
+    border-radius: 10px;
+
+}
+
+.headerh2 {
+    display: flex;
+    height: 99px;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+.hbox1 {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-left: 150px;
+}
+.hbox1 nav ul {
+    display: flex;
+    gap: 20px;
+}
+.hbox1 nav ul li {
+    list-style: none;
+}
+.hbox1 nav ul li a{
+    text-decoration: none;
+    color: black;
+    
+}
+nav ul li a:hover {
+    color: rgba(255, 149, 0, 1);
+    transition: 0.3s;
+}
+
+.hbox2 {
+    padding-right:150px;
+}
+
+.hb1 {
+    border: none;
+    background-color: white;
+    padding: 12px;
+    width: 80px;
+    border-radius: 8px;
+}
+
+.hb1:hover {
+    background-color:  rgba(255, 149, 0, 0.5);
+    transition: 0.3s;
+}
+.hb2 {
+    border: none;
+    background-color: rgba(255, 149, 0, 1);
+    padding: 12px;
+    border-radius: 8px;
+    width: 80px;
+    color: white;
+
+}
+.hb2:hover {
+   background-color: rgba(255, 149, 0, 0.3);
+   transition: 0.3s;
+   color: black;
+}
+
+
+main {
+    padding-top: 85px;
+}
+
+.sbox {
+    align-items: center;
+    text-align: left;
+}
+
+.secb1 {
+    display: flex;
+    justify-content: space-between;
+    height: 150px;
+    border-bottom: solid rgba(196, 196, 196, 0.3);
+}
+.secdv1 {
+    padding-left: 150px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+}
+
+.secdv2 {
+    width: 545px;
+    padding-right: 150px;
+    text-align: left;
+
+}
+
+.sec {
+    margin-top: 85px;
+    width: 1500px;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+    background-color: rgba(196, 196, 196, 0.15);
+    border-radius: 8px;
+    padding: 37px;
+}
+
+.box1 {
+    display: flex;
+    justify-content: space-between;
+    
+    align-items: center;
+}
+.box1 h3 {
+    font-size: 32px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 5px;
+}
+.bu {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: white;
+}
+
+.bu:hover {
+    background-color:  rgba(255, 149, 0, 0.5);
+    transition: 0.3s;
+}
+
+.box2 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: auto;
+   padding-top: 25px;
+   
+}
+
+.box2 img {
+    width: 385px;
+    height: 350px;
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 8px;
+    
+}
+
+.box3 {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    align-items: center;
+}
+
+.box3 div {
+    display: flex;
+    gap: 10px;
+    padding-left: 15px;
+}
+.box4 {
+    padding-top: 50px;
+    padding-left: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.minib4 {
+    margin-top: 15px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+.minib4 div {
+    width: 150px;
+}
+.minib4 div h1 {
+    margin-bottom: 5px;
+}
+
+
+footer {
+    background-color:  rgba(220, 219, 219, 0.5);
+    height: 250px;
+}
+
+.footd1 img{
+    padding-bottom: 30px;
+
+}
+
+.footd2 h4 {
+    padding-bottom: 15px;
+   
+}
+.footd2 p {
+    padding-bottom: 3px;
+}
+.footd2 h4 a {
+     list-style: none;
+    text-decoration: none;
+    color: black;
+}
+
+.footd3 h4 {
+    padding-bottom: 15px;
+}
+.footd3 p{
+    padding-bottom: 3px;
+}
+.footd3 h4 a {
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
+
+.footd4 h4 {
+    padding-bottom: 15px;
+}
+
+.footd4 div{
+    gap: 5px;
+}
+
+.footercon {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+footer {
+    padding: 100px;
+    margin-top: 65px;
+}
+
+.lstpc {
+    text-align: center;
+    align-items: center;
+    padding-top: 130px;
+}
+
+
+.flex {
+    display: flex;
+}
+
+/*მედიას ვერ ვაძლევ ამდენი მცდელობის მერე ისეთ ვიზუალს როგორიც ააქ 
+მარა წესით ნორმალურია*/
+
+@media (max-width: 460px) {
+
+     .headerh2 {
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .hbox1 {
+        padding-left: 0;
+        justify-content: center;
+    }
+
+    .hbox2 {
+        padding-right: 0;
+        display: flex;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+   
+    .secb1 {
+        flex-direction: column;
+        text-align: left;
+        padding: 20px 15px;
+        height: auto;
+        gap: 15px;
+        
+    }
+
+    .secdv1, .secdv2 {
+        width: 100%;
+        padding: 0;
+        
+    }
+
+    .secdv1 h1 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+
+    .secdv2 p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+
+   
+    .sec {
+        width: 95%;
+        margin: 40px auto;
+    }
+
+    .container {
+        width: 92%;
+        padding: 18px;
+        margin: auto;
+    }
+
+
+    
+    .box1 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        text-align: left;
+    }
+
+    .box1 h3 {
+        font-size: 20px;
+        line-height: 24px;
+    }
+
+
+   
+    .box2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 10px;
+        padding-top: 15px;
+    }
+
+    .box2 img {
+        width: 32%;
+        height: auto;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+
+    
+    .box3 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        padding-top: 15px;
+    }
+
+    .box3 div {
+        padding-left: 0 !important;
+    }
+
+
+    
+    .box4 {
+        padding: 20px 0 0 0;
+    }
+
+    .minib4 {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    .minib4 div {
+        width: 100%;
+    }
+
+    .minib4 div h1 {
+        font-size: 20px;
+        margin-bottom: 3px;
+    }
+
+
+   
+    footer {
+        height: auto;
+        padding: 40px 20px;
+        margin-top: 40px;
+    }
+
+    .footercon {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: left;
+    }
+
+    .lstpc {
+        text-align: center;
+        padding-top: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
